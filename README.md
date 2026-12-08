@@ -1,0 +1,1 @@
+Temporary initialization file; removed in the final plugin-only commit.
