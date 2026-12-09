@@ -1,0 +1,3 @@
+Brainy Website Builder
+
+WordPress 6.7+ and PHP 8.1+ required. Upload this ZIP in Plugins > Add New > Upload Plugin, activate it, then open Brainy in the WordPress admin menu. Configure integrations in their official plugins.

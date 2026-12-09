@@ -1,0 +1,13 @@
+Brainy runtime verification
+
+1. Back up the site and use staging when possible.
+2. Confirm HTTPS, supported WordPress/PHP, administrator access, and WooCommerce for commerce projects.
+3. Install only the official provider plugins selected in Brainy.
+4. Configure test credentials in sandbox mode; never place secrets in Brainy reports.
+5. In Brainy, save settings, run environment checks, and complete the applicable email, payment, webhook, artwork, fulfillment, tracking, recovery, and final audit checks.
+6. Record actual evidence: unverified is not passed, and blocked prerequisites must be resolved before launch.
+7. Run Complete simulation & testing and download the sanitized AI handoff.
+8. Use the shared pipeline rules: verify each step, checkpoint it, hold uncertainty, and commit only after required evidence and approval.
+9. Keep post-launch WordPress, browser, provider-sandbox, accessibility, performance, mutation, and recovery checks in the verification backlog until they are run on the intended environment.
+
+Live charges and live fulfillment are separate owner-controlled checks after sandbox verification.
