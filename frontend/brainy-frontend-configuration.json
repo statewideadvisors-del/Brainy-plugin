@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "wireframe": "commerce",
+  "pages": [
+    "home",
+    "shop",
+    "product",
+    "cart",
+    "checkout",
+    "account"
+  ],
+  "components": [
+    "announcement-bar",
+    "navigation",
+    "product-grid",
+    "product-detail",
+    "cart-summary",
+    "checkout",
+    "order-status"
+  ],
+  "primaryAction": "sell",
+  "responsive": [
+    "mobile",
+    "tablet",
+    "desktop"
+  ],
+  "accessibility": [
+    "keyboard-navigation",
+    "visible-focus",
+    "semantic-headings",
+    "form-labels",
+    "contrast-review"
+  ],
+  "performance": [
+    "responsive-images",
+    "font-display-swap",
+    "no-blocking-provider-call-on-first-paint"
+  ],
+  "handoff": "Use this configuration as the frontend implementation contract; do not infer pages or components from secrets or customer records."
+}
